@@ -60,6 +60,9 @@ Applications and services that integrate with Microsoft Teams.
 - [Trello](https://trello.com/) — Task and workflow management.
 - [Asana](https://asana.com/) — Project management platform.
 - [Jira](https://www.atlassian.com/software/jira) — Issue tracking and project management.
+- 
+- [Teamsmoji](https://www.teamsmoji.com/) - Free custom emoji packs and browser-based emoji maker for Teams.
+
 
 ## Automation & Workflows
 
