@@ -2,8 +2,6 @@ doc "Awesome Microsoft Teams" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.
   |
   | Microsoft Teams is one of the world's leading collaboration and communication platforms, supporting chat, meetings, calling, webinars, file sharing, automation, and business workflows. It serves organizations of all sizes across enterprise collaboration, education, government, and remote work environments.
@@ -12,6 +10,7 @@ doc "Awesome Microsoft Teams" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Official Resources" {
     | Official Microsoft Teams resources and documentation.
     |

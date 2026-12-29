@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.
+
+Microsoft Teams is one of the world's leading collaboration and communication platforms, supporting chat, meetings, calling, webinars, file sharing, automation, and business workflows. It serves organizations of all sizes across enterprise collaboration, education, government, and remote work environments.
+
+This list is intended for IT professionals, administrators, developers, business users, educators, consultants, remote teams, and organizations using Microsoft Teams.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.
-
-Microsoft Teams is one of the world's leading collaboration and communication platforms, supporting chat, meetings, calling, webinars, file sharing, automation, and business workflows. It serves organizations of all sizes across enterprise collaboration, education, government, and remote work environments.
-
-This list is intended for IT professionals, administrators, developers, business users, educators, consultants, remote teams, and organizations using Microsoft Teams.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Resources
 
