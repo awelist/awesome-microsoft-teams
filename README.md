@@ -1,8 +1,24 @@
-# Awesome Microsoft Teams [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Microsoft Teams
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [Administration & Governance](#administration-governance)
+- [Apps & Integrations](#apps-integrations)
+- [Automation & Workflows](#automation-workflows)
+- [Developer Resources](#developer-resources)
+- [Meetings & Collaboration](#meetings-collaboration)
+- [Security & Compliance](#security-compliance)
+- [Analytics & Monitoring](#analytics-monitoring)
+- [Learning Resources](#learning-resources)
+- [Communities](#communities)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.
 
@@ -11,20 +27,6 @@ Microsoft Teams is one of the world's leading collaboration and communication pl
 This list is intended for IT professionals, administrators, developers, business users, educators, consultants, remote teams, and organizations using Microsoft Teams.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [Administration & Governance](#administration--governance)
-- [Apps & Integrations](#apps--integrations)
-- [Automation & Workflows](#automation--workflows)
-- [Developer Resources](#developer-resources)
-- [Meetings & Collaboration](#meetings--collaboration)
-- [Security & Compliance](#security--compliance)
-- [Analytics & Monitoring](#analytics--monitoring)
-- [Learning Resources](#learning-resources)
-- [Communities](#communities)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -159,4 +161,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
