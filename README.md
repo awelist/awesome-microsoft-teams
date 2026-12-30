@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, integrations, apps, automation platforms, developer resources, learning materials, and communities for Microsoft Teams.
 
@@ -10,7 +10,7 @@ Microsoft Teams is one of the world's leading collaboration and communication pl
 
 This list is intended for IT professionals, administrators, developers, business users, educators, consultants, remote teams, and organizations using Microsoft Teams.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -142,16 +142,16 @@ Communities and discussion groups focused on Microsoft Teams.
 
 ## Related Awesome Lists
 
-- [Awesome Productivity](https://github.com/brandonhimpfen/awesome-productivity) — Productivity tools, workflows, and resources.
-- [Awesome Remote Work](https://github.com/brandonhimpfen/awesome-remote-work) — Tools and resources for distributed teams.
-- [Awesome Digital Nomads](https://github.com/brandonhimpfen/awesome-digital-nomads) — Resources and tools for location-independent professionals.
-- [Awesome Power BI](https://github.com/brandonhimpfen/awesome-power-bi) — Power BI tools, resources, and learning materials.
-- [Awesome Excel](https://github.com/brandonhimpfen/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
-- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Artificial intelligence tools and resources.
-- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis) — APIs, SDKs, and developer resources.
-- [Awesome Cybersecurity](https://github.com/brandonhimpfen/awesome-cybersecurity) — Security tools, frameworks, and educational resources.
-- [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Marketing tools and platforms.
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas) — Software-as-a-Service platforms and resources.
+- [Awesome Productivity](https://github.com/awelist/awesome-productivity) — Productivity tools, workflows, and resources.
+- [Awesome Remote Work](https://github.com/awelist/awesome-remote-work) — Tools and resources for distributed teams.
+- [Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads) — Resources and tools for location-independent professionals.
+- [Awesome Power BI](https://github.com/awelist/awesome-power-bi) — Power BI tools, resources, and learning materials.
+- [Awesome Excel](https://github.com/awelist/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
+- [Awesome AI](https://github.com/awelist/awesome-ai) — Artificial intelligence tools and resources.
+- [Awesome APIs](https://github.com/awelist/awesome-apis) — APIs, SDKs, and developer resources.
+- [Awesome Cybersecurity](https://github.com/awelist/awesome-cybersecurity) — Security tools, frameworks, and educational resources.
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Marketing tools and platforms.
+- [Awesome SaaS](https://github.com/awelist/awesome-saas) — Software-as-a-Service platforms and resources.
 
 ## Contribute
 
